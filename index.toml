@@ -37,12 +37,12 @@ metafile = true
 
 [[files]]
 file = "mods/chat-heads.pw.toml"
-hash = "0be21258836c8fc4c9f357d1bcf3c5d8e2e4783be185f9d33c7519a082b53256"
+hash = "0d1b5809ad943eb5f981fed8e44edade646c8a4456c1dec68a39ebf71c3429f2"
 metafile = true
 
 [[files]]
 file = "mods/clientsort.pw.toml"
-hash = "624722e5e92cb5d348c525186ff2419880764a14228eea65188ae5615f815bad"
+hash = "78210a8d4cf14a42752f7da0408548f3bf8be3a9b971e9b13e97882437d2e9ae"
 metafile = true
 
 [[files]]
@@ -92,7 +92,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "8e95af7846a17b79c449a7e4770bd2096ce43e743c82dd4b294123bb182703ab"
+hash = "dba3b233ae8f967a94f5a3a0db984cbb8f5e6322aed789a4cc26654377c781d3"
 metafile = true
 
 [[files]]
@@ -127,7 +127,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "ab92f67f7856b449b003113775d0a20a0034878de506c0953689eebe1582926d"
+hash = "bfd4a6683432d5afbf08bebb0d5f34f25f92e91fc99bb13b6ecac43cdd3f2e2d"
 metafile = true
 
 [[files]]
