@@ -1,0 +1,13 @@
+name = "BlazingVulkan"
+author = "vcpd1"
+version = "0.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "7d24eb179af39747c58b32c126fd821645d18265a00b7f1d5aba281a67afcf9d"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4"

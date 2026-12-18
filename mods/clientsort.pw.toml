@@ -1,0 +1,13 @@
+name = "Client Sort"
+filename = "clientsort-fabric-3.105.0-beta.2+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/K0AkAin6/versions/rnr0Fg31/clientsort-fabric-3.105.0-beta.2%2B26.4.jar"
+hash-format = "sha512"
+hash = "b3b1e3abbd00dadd12fc955a4996a4d59bd70e5c072ebfd2e06ef061fbac485a7ee09155a4f00d4b1a06d32609e0c8e349e0f3582b476079a9dbdea91e0251da"
+
+[update]
+[update.modrinth]
+mod-id = "K0AkAin6"
+version = "rnr0Fg31"
