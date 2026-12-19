@@ -11,3 +11,8 @@ hash = "fea877e09941853e48a6e3f9f748b9a075e9554c7699b325173a704458829c21e23fd020
 [update.modrinth]
 mod-id = "p8RJPJIC"
 version = "NUWq00pf"
+
+[option]
+optional = true
+default = true
+description = "It might be redundant, given the game's transition to SDL3"
