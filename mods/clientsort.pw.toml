@@ -11,3 +11,8 @@ hash = "ba08f5cdde61bec27b1c524f8bbd39c8386d903d6b9fee4b4a875f493345349001a5a642
 [update.modrinth]
 mod-id = "K0AkAin6"
 version = "XNG9jjKL"
+
+[option]
+optional = true
+default = false
+description = "It very often leads to an auto-ban on servers due to rapid inventory manipulations"

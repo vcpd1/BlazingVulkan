@@ -11,6 +11,11 @@ hash = "e6f1fcbdcbe4da5a0b73e93b40d6a7417e075090d20a377d70b290dde2193d78"
 metafile = true
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "c2eaa546be4ca055e5e4b43d1b6f66b05881d2f44e51cadacb024c1d0cff0c30"
+metafile = true
+
+[[files]]
 file = "mods/asynclogger.pw.toml"
 hash = "2566ab3c597dc77177246c39b14677c9746e093fd52873c94c986c4acbce91fc"
 metafile = true
@@ -42,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/clientsort.pw.toml"
-hash = "78210a8d4cf14a42752f7da0408548f3bf8be3a9b971e9b13e97882437d2e9ae"
+hash = "77c6055bc0da5b785625cd46a2ac1765c285ca412b1ba08f49017abf0c952287"
 metafile = true
 
 [[files]]
@@ -57,7 +62,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlify.pw.toml"
-hash = "5845243301c5df13ea83edc7e2cbdbd96ebaaf8ff4831252a516d537a8274458"
+hash = "6fb169f99e2f37df889cb7ed8cc513fd85b7c97808d859bed691479eb2ee3cd1"
 metafile = true
 
 [[files]]
@@ -107,7 +112,12 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "0697513408f7691eec3d0a1654a971dd87fee3f9513894b647e81187b1c746ea"
+hash = "aa7aa1da5d60ec642028bd048d51ed29ee5477b42da4de750d035a940c78a080"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "37012efdd5bfc0bd037e6279693326250da988ef6f995a8c41b86c0cc715ce37"
 metafile = true
 
 [[files]]
@@ -142,7 +152,12 @@ metafile = true
 
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
-hash = "a9ce60f4fc38dd4fd81850cf6cd6dbd4edff9b4d412873baf46f137ced10a4ea"
+hash = "bec2ac93c9499aa0ef132a0e022a0d1a0847ae925d1fd221cdec8817d32830fe"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "2939a5645884f0baeaa5fab18796345ef38146e745c61d9fda3826242cabd0e1"
 metafile = true
 
 [[files]]
@@ -162,7 +177,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "f28d04fb47f15af9fc3c13fc2637599b4faaf4b5a871c4c96194377c32d60128"
+hash = "1df58aed1c1d33b3fefb75475d52dd1cf115e7f35f901fd1fa058f5703d113d8"
 metafile = true
 
 [[files]]
@@ -177,7 +192,7 @@ metafile = true
 
 [[files]]
 file = "mods/spark.pw.toml"
-hash = "00df37dc62293de44beb97e2d2018f9836d687e1220c20cf2af1996abfcfe0e4"
+hash = "77a22b8ee615e8e667dca163fd4807045ba18a5acb7144e97777d438755b6146"
 metafile = true
 
 [[files]]

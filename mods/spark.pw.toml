@@ -11,3 +11,8 @@ hash = "8051d46698167b33b3d5ae1bb9441ef4f546654d89807236660ee6f72976700df5cbd2b4
 [update.modrinth]
 mod-id = "l6YH9Als"
 version = "Sfi1IoBO"
+
+[option]
+optional = true
+default = false
+description = "Profiler. Needed only when there are performance issues"

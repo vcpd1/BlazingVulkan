@@ -15,4 +15,5 @@ version = "NUWq00pf"
 [option]
 optional = true
 default = true
-description = "It might be redundant, given the game's transition to SDL3"
+description = "Good on Windows, negleagable on Linux"
+

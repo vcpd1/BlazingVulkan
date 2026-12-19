@@ -11,3 +11,8 @@ hash = "514f415c799d41999d58b069d295296fa26ca71ba6eb4a37a3d8c6b38782d634b133e876
 [update.modrinth]
 mod-id = "DOUdJVEm"
 version = "1u3hz6Zk"
+
+[option]
+optional = true
+default = false
+description = "It very often leads to an auto-ban on servers due to rapid inventory manipulations. Also, it's not particularly useful when playing with KBM"

@@ -11,3 +11,8 @@ hash = "9abed9c7875b636b2d5876b2dd858037364cf55c85f1ef937e23596f582c0aa19f8f8cbe
 [update.modrinth]
 mod-id = "9eGKb6K1"
 version = "yAnufIxa"
+
+[option]
+optional = true
+default = true
+description = "It’s not particularly useful on servers where the mod isn’t installed server-side, nor in co-op sessions where everyone used to use Discord. However, it’s becoming increasingly common on modern servers, furthermore, it doesn’t interfere with client-server communication — making it safe for anti-cheat systems—which is why it’s enabled by default"
