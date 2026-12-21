@@ -27,7 +27,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-block-entities.pw.toml"
-hash = "e1bb88d0a0f49a4c1c0b2f89863de7653e86b2c629034819e829c25856aac269"
+hash = "e3ce27a932f12d472c566cf3a82b9e829d215cfc9f4559eaac87c65d3b22d8ea"
 metafile = true
 
 [[files]]
@@ -77,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "ccf2f24d53d8cbf7d13dc619a49e1589f73e340f61ff76c8ab9482064a168db7"
+hash = "0321700cec783a0f62ed372e784061fd47b9238f3db64d6b07112844bec8f2f0"
 metafile = true
 
 [[files]]
@@ -87,7 +87,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "e0ea022f4821064c5ade34905b55a29c72ab2eba006a7ae2e92d25fe8edb1771"
+hash = "9f834f5c992aab6addba1b554a63c4e0b974de44cb92526ee84aea18142eef00"
 metafile = true
 
 [[files]]
@@ -137,7 +137,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "bfd4a6683432d5afbf08bebb0d5f34f25f92e91fc99bb13b6ecac43cdd3f2e2d"
+hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
 metafile = true
 
 [[files]]
@@ -202,5 +202,5 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/translations-for-sodium.pw.toml"
-hash = "178f71a65ddbd8c836050355e5c0411a660f19242502cfcb7c50d3f7f35b2d42"
+hash = "b254411133abbb66bfeeb12fb76d2f91fa5c03bd49aa2fd14c4a0465c55c0c08"
 metafile = true
