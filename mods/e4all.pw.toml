@@ -1,0 +1,13 @@
+name = "e4all"
+filename = "e4all-fabric-3.0.0-beta.3-modern.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fB1gJLGX/versions/6OlP0qVs/e4all-fabric-3.0.0-beta.3-modern.jar"
+hash-format = "sha512"
+hash = "5bee9775aa2d466f542ef86dfbb584a598ea10ed421bf368916d39bbbe1ac4139090f8a7c5176b7ee1e80b984d32405b4cc7c85e170b4df0334484f13b25c977"
+
+[update]
+[update.modrinth]
+mod-id = "fB1gJLGX"
+version = "6OlP0qVs"

@@ -76,6 +76,11 @@ hash = "8d60af0abac9e71ecfa0867b28cfd3692af49991258792e9ea343ac8c792f9da"
 metafile = true
 
 [[files]]
+file = "mods/e4all.pw.toml"
+hash = "a916bf5cf531c6dbc3519f47d1c1642a5b6efb331cb893faad0d8b80cb4f12fe"
+metafile = true
+
+[[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "ccf2f24d53d8cbf7d13dc619a49e1589f73e340f61ff76c8ab9482064a168db7"
 metafile = true
