@@ -27,7 +27,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-block-entities.pw.toml"
-hash = "9affd0cd475a8ad6f20b351334814e77ee878e1d8b227b661f17135788083653"
+hash = "d01d7b4886acdccf7ea94143282039b6be5a672bc72275bddf9e400c2788856d"
 metafile = true
 
 [[files]]
