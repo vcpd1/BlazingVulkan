@@ -211,6 +211,16 @@ hash = "37b27e3fcf8e3f437e5cd1fac562c521620170f86c128b7143f7ff6612f295fb"
 metafile = true
 
 [[files]]
+file = "resourcepacks/default-dark-mode.pw.toml"
+hash = "efcd5776b9cfcee8a58cf5e597b4255b02ce057fc98651a7c6b99edd679aefe2"
+metafile = true
+
+[[files]]
 file = "resourcepacks/translations-for-sodium.pw.toml"
 hash = "81073b240199533650e7dd4cefbde26cd380c73405a032ec25e80cdcc887e029"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "80af4c44d04126210e622677a7f0331bb6fb17abda4be5fb7fe9561f3a0fe470"
 metafile = true
